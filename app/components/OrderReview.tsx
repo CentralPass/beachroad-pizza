@@ -237,7 +237,6 @@ export function OrderReview({ token }: { token: string }) {
           {step === "feedback" ? (
             <form className="review-form" onSubmit={submit} noValidate>
               <Stars value={rating} onChoose={(n) => (n === 5 ? void choose(5) : setRating(n))} disabled={busy} />
-              <p className="review-lead">Thanks for being honest. This goes straight to the team, not online.</p>
 
               <fieldset className="review-issues">
                 <legend>What could have been better?</legend>
